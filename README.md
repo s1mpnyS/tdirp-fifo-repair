@@ -25,6 +25,12 @@ source and retained records into a temporary directory and preserves the
 historical paths required by the signed evidence. The pinned commit and the
 instructions for a fresh coordination run are inside source.zip.
 
+## Two-vehicle experiments
+
+The [fleet study](fleet/) includes the algorithm, synthetic inputs and
+retained results for the four-arm ablation and six-period confirmation.
+Its verifier reproduces the reported comparisons from the recorded runs.
+
 ## Appendix inputs and results
 
 The appendix-linux/ directory contains the saved Appendix cell results, plans,

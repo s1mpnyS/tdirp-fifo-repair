@@ -1,0 +1,5 @@
+# Extra pin for the matched ILS experiment; install on top of code/requirements.txt
+# and code/research_artifacts/tdirp_v17/requirements.txt (Python >= 3.11).
+-r ../../requirements.txt
+-r ../../research_artifacts/tdirp_v17/requirements.txt
+highspy==1.16.0
